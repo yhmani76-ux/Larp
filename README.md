@@ -67,13 +67,7 @@ A full script with every element is in `MobileUILib_Example.lua`.
 From a link (GitHub raw):
 
 ```lua
-local Library = loadstring(game:HttpGet("YOUR_RAW_LINK"))()
-```
-
-From a local file:
-
-```lua
-local Library = loadstring(readfile("MobileUILib__4_.lua"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/yhmani76-ux/Larp/refs/heads/main/LarpUi.lua"))()
 ```
 
 The library returns a table. `Library:CreateWindow(opts)` returns the `Window`.
