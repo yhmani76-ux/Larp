@@ -32,7 +32,7 @@ Everything below was written from the library source. Anything marked *(optional
 ## Quick start
 
 ```lua
-local Library = loadstring(game:HttpGet("YOUR_RAW_LINK_TO_MobileUILib__4_.lua"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/yhmani76-ux/Larp/refs/heads/main/LarpUi.lua"))()
 
 local Window = Library:CreateWindow({
 	Title = "My Hub",
