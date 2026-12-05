@@ -1,4 +1,4 @@
-# MobileUILib
+# LarpUILib
 
 A phone-friendly Roblox (Luau) UI library for executors. Big touch targets, a draggable and resizable window, a round open/close button, 31 themes, smooth popups, configs, and a ready-made Settings tab.
 
